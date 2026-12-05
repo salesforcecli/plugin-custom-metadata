@@ -1,3 +1,9 @@
+## [4.0.24](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.23...4.0.24) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([68dea49](https://github.com/salesforcecli/plugin-custom-metadata/commit/68dea4936b5725595a5160a4137d92dfabc494c5))
+
 ## [4.0.23](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.22...4.0.23) (2026-12-05)
 
 ### Bug Fixes
