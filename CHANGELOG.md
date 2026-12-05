@@ -1,3 +1,9 @@
+## [4.0.22](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.21...4.0.22) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([eae7ff1](https://github.com/salesforcecli/plugin-custom-metadata/commit/eae7ff1ddc9fbdce858184c3f8a6e95340a5200e))
+
 ## [4.0.21](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.20...4.0.21) (2026-12-05)
 
 ### Bug Fixes

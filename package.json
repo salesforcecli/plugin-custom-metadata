@@ -1,7 +1,7 @@
 {
   "name": "@salesforce/plugin-custom-metadata",
   "description": "Tools for working with custom metadata types and their records.",
-  "version": "4.0.21",
+  "version": "4.0.22",
   "contributors": [
     {
       "name": "Carolyn Grabill",
