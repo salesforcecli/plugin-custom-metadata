@@ -1,3 +1,9 @@
+## [4.0.23](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.22...4.0.23) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([735b1d9](https://github.com/salesforcecli/plugin-custom-metadata/commit/735b1d90d59213c97d9b3d50709cd5171d4b04e6))
+
 ## [4.0.22](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.21...4.0.22) (2026-12-05)
 
 ### Bug Fixes
