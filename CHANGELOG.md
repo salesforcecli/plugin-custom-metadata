@@ -1,3 +1,9 @@
+## [4.0.21](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.20...4.0.21) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump fast-xml-parser from 5.12.0 to 5.12.1 ([36dce35](https://github.com/salesforcecli/plugin-custom-metadata/commit/36dce3569452e0924aa2cede83271eff8f6f6bf2))
+
 ## [4.0.20](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.19...4.0.20) (2026-11-12)
 
 ### Bug Fixes
