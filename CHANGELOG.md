@@ -1,3 +1,9 @@
+## [4.0.25](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.24...4.0.25) (2026-12-16)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([b4c465e](https://github.com/salesforcecli/plugin-custom-metadata/commit/b4c465ee69e1d2bb570d88bc8512131f2d5dae25))
+
 ## [4.0.24](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.23...4.0.24) (2026-12-05)
 
 ### Bug Fixes
