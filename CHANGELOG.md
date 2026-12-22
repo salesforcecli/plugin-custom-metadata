@@ -1,3 +1,9 @@
+## [4.0.26](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.25...4.0.26) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([445776c](https://github.com/salesforcecli/plugin-custom-metadata/commit/445776ce8a0e56914781e32c7a93d2495137fad2))
+
 ## [4.0.25](https://github.com/salesforcecli/plugin-custom-metadata/compare/4.0.24...4.0.25) (2026-12-16)
 
 ### Bug Fixes
